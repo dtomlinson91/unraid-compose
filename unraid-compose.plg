@@ -3,10 +3,10 @@
   <!ENTITY name       "unraid-compose">
   <!ENTITY title      "docker compose">
   <!ENTITY author     "dtomlinson">
-  <!ENTITY version    "2026.11.23">
-  <!ENTITY upstream   "5.8.0">
-  <!ENTITY package    "unraid-compose-5.8.0-x86_64-2026.11.23">
-  <!ENTITY sha256     "df9463507bbbed3bab4fb788857dc9c7852c045542506bd6801d809989083417">
+  <!ENTITY version    "2026.11.30">
+  <!ENTITY upstream   "5.8.1">
+  <!ENTITY package    "unraid-compose-5.8.1-x86_64-2026.11.30">
+  <!ENTITY sha256     "aa6fd754668cf59f2c922cb362b2742197d8b82ceecaf6ad8cffe2bb171ecf15">
   <!ENTITY gitURL     "https://github.com/dtomlinson91/&name;">
   <!ENTITY pluginURL  "&gitURL;/raw/main/&name;.plg">
   <!ENTITY packageURL "&gitURL;/releases/download/&version;/&package;.txz">
@@ -15,6 +15,9 @@
 <PLUGIN name="&name;" author="&author;" version="&version;" pluginURL="&pluginURL;" support="&gitURL;" min="6.8.3">
 
 <CHANGES>
+### 2026.11.30
+- docker compose 5.8.1
+
 ### 2026.11.23
 - docker compose 5.8.0
 
